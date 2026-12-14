@@ -23,6 +23,9 @@ async function cargarMenu() {
         enlace.setAttribute("aria-current", "page");
       }
     }
+
+    // A4 · Colocar
+    nav.querySelector("ul").replaceWith(lista);
   } catch (error) {
     // Sin mensaje en la página: queda el menú de respaldo
     console.warn("Se usa el menú de respaldo:", error.message);
